@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Data Analytics Dashboard</title>
+</head>
+<body>
+    <h2>AI Powered Data Analytics</h2>
+
+    <form method="post">
+        <input type="text" name="question" placeholder="Ask in English or Hindi" size="50">
+        <button type="submit">Ask AI</button>
+    </form>
+
+    {% if data %}
+        <h3>Result</h3>
+        {{ data|safe }}
+    {% endif %}
+</body>
+</html>

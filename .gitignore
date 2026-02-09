@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.db
+.env
+.env.*
+students_report.xlsx
+teachers_report.xlsx
